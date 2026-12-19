@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S 強項深度實證 | QMSS SWOT</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body class="theme-s">
+  <div class="bg-grid"></div>
+  <div class="scroll-progress"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" style="background: linear-gradient(135deg, #10B981, #059669);">S</div>
+        <div class="brand-text">
+          <span class="brand-title">港澳信義會慕德中學</span>
+          <span class="brand-sub">PAGE 02 · STRENGTHS EVIDENCE</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主導覽">
+        <a href="index.html" class="nav-pill"><span class="dot"></span>01 總覽簡報</a>
+        <a href="strengths.html" class="nav-pill pill-s active"><span class="dot"></span>02 S 強項</a>
+        <a href="weaknesses.html" class="nav-pill pill-w"><span class="dot"></span>03 W 弱項</a>
+        <a href="opportunities.html" class="nav-pill pill-o"><span class="dot"></span>04 O 機遇</a>
+        <a href="threats.html" class="nav-pill pill-t"><span class="dot"></span>05 T 危機</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero" data-reveal="fade-up">
+      <span class="eyebrow badge-s">PAGE 02 / 05 · STRENGTHS · 內部優勢實證</span>
+      <h1 class="hero-title"><span class="gradient-s">S 強項：具體數據與例子</span></h1>
+      <p class="hero-lead">
+        憑藉 75 年辦學底蘊、高學歷師資與全人關愛文化，慕德中學在「守護基本合格線」、「創科與特色選修科增值」、「SDG 綠色校園品牌」及「跨班別體藝展才」四大維度展現紮實的校本實力。
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card" style="--card-accent: #10B981;">
+          <div class="kpi-label">2026 DSE 2+ 跑贏全港</div>
+          <div class="kpi-value" style="color:#6EE7B7;">15 / 16 科</div>
+          <div class="kpi-note">中史、歷史、資通、旅款、視藝、M1 達 100%</div>
+        </div>
+        <div class="kpi-card" style="--card-accent: #10B981;">
+          <div class="kpi-label">ICT 資通科 4+ 達標率</div>
+          <div class="kpi-value" style="color:#6EE7B7;">61.5%</div>
+          <div class="kpi-note">高於全港 +26.2% · 連續兩屆出產 5**</div>
+        </div>
+        <div class="kpi-card" style="--card-accent: #10B981;">
+          <div class="kpi-label">近五年累計學生獲獎</div>
+          <div class="kpi-value" style="color:#6EE7B7;">854 筆</div>
+          <div class="kpi-note">涵蓋亞洲盃獨木舟、全港校際及智能棋藝</div>
+        </div>
+        <div class="kpi-card" style="--card-accent: #10B981;">
+          <div class="kpi-label">APASO 國民身份認同</div>
+          <div class="kpi-value" style="color:#6EE7B7;">Q 值 116</div>
+          <div class="kpi-note">高一成長營滿意度 97.4% · 關愛氛圍濃厚</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS -->
+    <section class="section-block" data-reveal="zoom-in">
+      <h2 class="section-title">數據視覺化：DSE「保底效能」與強項選修科表現</h2>
+      <p class="section-desc">根據 2025–26 DSE 實證數據，本校 2+ 合格率全面跑贏全港基準，而 ICT、中史、健社、經濟、歷史與旅款等選修科在 3+／4+ 表現尤為突出。</p>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="panel-header">
+            <span class="panel-title">2025–26 DSE 2+ 合格率：QMSS vs 全港 (%)</span>
+            <span class="panel-tag">15/16 科跑贏全港</span>
+          </div>
+          <div class="chart-wrap"><canvas id="chartS2Plus"></canvas></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="panel-header">
+            <span class="panel-title">校本強項選修科 3+ 表現：QMSS vs 全港 (%)</span>
+            <span class="panel-tag">特色科增值顯著</span>
+          </div>
+          <div class="chart-wrap"><canvas id="chartSStrongElectives"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVIDENCE CARDS -->
+    <section class="section-block" data-reveal="fade-up">
+      <h2 class="section-title">五大核心強項實證與具體例子</h2>
+      <p class="section-desc">以下所有實例均源自學校官方計劃書、評估報告、DSE 統計及近五年獲獎統計表（已全面匿名處理）。</p>
+
+      <div class="evidence-grid">
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-s-soft); color:#6EE7B7;">S-01</span>
+            <span class="panel-tag">學與教 · 保底與創科</span>
+          </div>
+          <h3 class="ev-title">極強的「保底合格」教學效能與創科選修優勢</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>主科 2+ 遠超全港</strong>：2025–26 中文 98.2%（+8.6%）、英文 93.9%（+14.6%）、數學 93.0%（+8.8%），印證課後「能力提升課程」（407 人次）與「英語銜接課程」（166 人次）確實守住底線。</li>
+              <li><strong>ICT 連續兩屆強勢</strong>：2025–26 3+ 達 84.6%（+24.7%）、4+ 達 61.5%（+26.2%）、5+ 達 15.4%，與 W 班 STEAM 增潤課（Rm 513 Maker Space，出席率 100%，無人機比賽獲優異獎）形成協同效應。</li>
+              <li><strong>6W 精英班穩健產出</strong>：2026 年在整體回落下，6W 仍維持 25 人達 332A（Best 5 平均 17.88），前段學生具抗跌力。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：24–25 / 25–26 DSE 成績統計、多元學習津貼評估報告</div>
+        </article>
+
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-s-soft); color:#6EE7B7;">S-02</span>
+            <span class="panel-tag">校風 · 價值與關愛</span>
+          </div>
+          <h3 class="ev-title">連貫的品格教育體系與高凝聚力校園文化</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>六年框架恆常深化</strong>：承接「愛慕德‧信義人（仁）」（25/26 推「義」、26/27 推「仁」）與「凝聚、關愛、展才」，扣連「成長思維」及「QMERS 僕人領袖」五大素質。</li>
+              <li><strong>問卷與 APASO 數據亮眼</strong>：國民身份認同 Q 值大部份達 116；高一成長營 97.4% 認同留下美好回憶、95% 認同增進班級團結；「共建和諧」社區服務 93.3% 體會關懷他人、94.8% 學懂以真誠尊重待人。</li>
+              <li><strong>領袖梯隊制度化</strong>：設約 45 人學校領袖生團隊、20+ 人輔導領袖生、升輔大使、可持續發展大使及基督徒領袖訓練 Luminaries。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：2024–2027 三年工作計劃、2025–26 全方位學習報告</div>
+        </article>
+
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-s-soft); color:#6EE7B7;">S-03</span>
+            <span class="panel-tag">校園品牌 · SDG / ESG</span>
+          </div>
+          <h3 class="ev-title">辨識度極高的「可持續發展（SDG / ESG）」校園品牌</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>納入學校關注事項三</strong>：緊扣聯合國 SDG 7、12、13 及校園 ESG 減碳約章，落實 Know–Act–Lead 策略。</li>
+              <li><strong>軟硬件並重</strong>：建置七樓「慕德綠化天地」、推進地下「智能水耕種植園地」、校本 AI 回收分類裝置，以及一人一花、豹龜與睫角守宮保育計劃。</li>
+              <li><strong>延伸至實習與境外考察</strong>：銜接環保署工作影子計劃及新加坡可持續發展與職涯探索考察團（滿意度達 90%）。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：2025–26 / 2026–27 學校周年計劃、全方位學習報告</div>
+        </article>
+
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-s-soft); color:#6EE7B7;">S-04</span>
+            <span class="panel-tag">體藝展才 · 854 筆獎項</span>
+          </div>
+          <h3 class="ev-title">體藝「展才」跨班開花，獨木舟達亞洲級水準</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>近五年累計 854 筆獲獎紀錄</strong>：2022–23（45 筆）、2023–24（210 筆）、2024–25（366 筆）、2025–26（192 筆）、2026–27 首四個月已達 41 筆。</li>
+              <li><strong>水上運動王牌品牌</strong>：2026 Hong Kong Paddle Cup（Ocean Canoe 亞洲盃系列賽）男子 U18 勇奪冠軍、亞軍及第四名；校際獨木舟男子團體季軍；西貢短途大賽團體盃全場總亞軍。</li>
+              <li><strong>惠及非學術精英班</strong>：獲獎隊伍橫跨 T、K、P、W 班（含越野 D3A3 多組三甲、嶺大校際象棋賽亞軍及第 4–6 名），讓不同能力學生均找到成功感。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：近五年學生獲獎整理（2022–27）、2026–27 學校獎項</div>
+        </article>
+
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-s-soft); color:#6EE7B7;">S-05</span>
+            <span class="panel-tag">歷史底蘊 · 生涯規劃</span>
+          </div>
+          <h3 class="ev-title">75 年辦學傳承、穩固外間網絡與六級生涯規劃</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>歷史與師資優勢</strong>：創校於 1950 年，2025 年圓滿舉行 75 周年校慶及挪威尋根之旅；100% 教師具學士學位、約 52% 具碩／博士學歷，並聘有外籍英語教師。</li>
+              <li><strong>六級連貫生涯規劃</strong>：中一《我的夢想日誌》與中四「看三年前的信」首尾呼應；中六 JUPAS 申請率逾九成，應用學習（ApL）12 人報讀全數取錄。</li>
+              <li><strong>成熟外間與校友支援</strong>：與理大、家福會、CLAP@JC、學友社、PTA 家長職場計劃及校友會（14 位校友支援中一迎新）緊密合作。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：升學及生涯規劃周年報告、學校官網校史時間軸</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5-YEAR AWARDS SUMMARY TABLE -->
+    <section class="section-block" data-reveal="fade-up">
+      <h2 class="section-title">近五年學生獲獎紀錄分布（2022–2027 匿名統計）</h2>
+      <p class="section-desc">統計源自校本近五年學生獲獎整理資料庫，反映學校課外活動與體藝培育的持續產出規模。</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>學年</th>
+              <th class="num">獲獎明細筆數</th>
+              <th>主要亮點範疇（匿名摘要）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>2022–23</td><td class="num">45</td><td>獨木舟校際男女團體三甲、羽毛球男丙冠軍、全港綠色微電影銀獎、家長教育短片冠軍</td></tr>
+            <tr><td>2023–24</td><td class="num">210</td><td>獨木舟校際男女團體亞軍、朗誦、辯論、合唱團及多元體藝賽事全面增長</td></tr>
+            <tr><td>2024–25</td><td class="num">366</td><td>創五年紀錄高峰，涵蓋藝術及文化、體藝、兩文三語及智能發展等多個領域</td></tr>
+            <tr><td>2025–26</td><td class="num">192</td><td>女子丙組學界排球季軍、全港校際服務辯論及青苗辯論盃最佳辯論員、無人機及數學奧數獲獎</td></tr>
+            <tr><td>2026–27（9–12月）</td><td class="num tag-pos">41（持續增長）</td><td>亞洲盃系列獨木舟 U18 冠亞軍、校際獨木舟男團季軍、越野 D3A3 多組三甲、全國青少年水球賽季軍、嶺大校際象棋亞軍</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="page-nav-footer">
+      <a href="index.html" class="page-nav-card">
+        <span class="page-nav-dir">← PREVIOUS PAGE</span>
+        <span class="page-nav-label">01 總覽簡報</span>
+      </a>
+      <a href="weaknesses.html" class="page-nav-card next">
+        <span class="page-nav-dir">NEXT PAGE →</span>
+        <span class="page-nav-label" style="color:#FDA4AF;">03 W 弱項：具體數據與例子</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      港澳信義會慕德中學（QMSS）SWOT 策略簡報 · Page 02 Strengths · 全站不含任何學生個人資料
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+    initChartDefaults();
+    new Chart(document.getElementById('chartS2Plus'), {
+      type: 'bar',
+      data: {
+        labels: ['中文', '英文', '數學', '企財', '中史', '經濟', '地理', '歷史', '資通', '旅款', '視藝', 'M1'],
+        datasets: [
+          {
+            label: 'QMSS 2025–26 (2+)',
+            data: [98.2, 93.9, 93.0, 97.3, 100, 96.8, 97.2, 100, 100, 100, 100, 100],
+            backgroundColor: 'rgba(16, 185, 129, 0.82)',
+            borderRadius: 6
+          },
+          {
+            label: '全港基準 (2+)',
+            data: [89.6, 79.3, 84.2, 91.3, 91.2, 86.2, 88.1, 93.1, 85.6, 77.5, 85.5, 92.3],
+            backgroundColor: 'rgba(148, 163, 184, 0.28)',
+            borderRadius: 6
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { y: { beginAtZero: false, min: 65, max: 105, ticks: { callback: v => v + '%' } } },
+        plugins: { legend: { position: 'top' } }
+      }
+    });
+
+    new Chart(document.getElementById('chartSStrongElectives'), {
+      type: 'bar',
+      data: {
+        labels: ['中史', '資通 (ICT)', '歷史', '經濟', '健社 (HMSC)', '旅款 (THS)'],
+        datasets: [
+          {
+            label: 'QMSS 2025–26 (3+)',
+            data: [100.0, 84.6, 80.0, 77.4, 60.0, 47.8],
+            backgroundColor: 'rgba(52, 211, 153, 0.85)',
+            borderRadius: 6
+          },
+          {
+            label: '全港基準 (3+)',
+            data: [67.3, 59.9, 72.1, 68.0, 46.0, 39.9],
+            backgroundColor: 'rgba(148, 163, 184, 0.28)',
+            borderRadius: 6
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { y: { beginAtZero: true, max: 105, ticks: { callback: v => v + '%' } } },
+        plugins: { legend: { position: 'top' } }
+      }
+    });
+  </script>
+</body>
+</html>
