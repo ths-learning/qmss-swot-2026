@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T 危機深度實證與破局建議 | QMSS SWOT</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body class="theme-t">
+  <div class="bg-grid"></div>
+  <div class="scroll-progress"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" style="background: linear-gradient(135deg, #F59E0B, #D97706);">T</div>
+        <div class="brand-text">
+          <span class="brand-title">港澳信義會慕德中學</span>
+          <span class="brand-sub">PAGE 05 · THREATS &amp; ROADMAP</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主導覽">
+        <a href="index.html" class="nav-pill"><span class="dot"></span>01 總覽簡報</a>
+        <a href="strengths.html" class="nav-pill pill-s"><span class="dot"></span>02 S 強項</a>
+        <a href="weaknesses.html" class="nav-pill pill-w"><span class="dot"></span>03 W 弱項</a>
+        <a href="opportunities.html" class="nav-pill pill-o"><span class="dot"></span>04 O 機遇</a>
+        <a href="threats.html" class="nav-pill pill-t active"><span class="dot"></span>05 T 危機</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero" data-reveal="fade-up">
+      <span class="eyebrow badge-t">PAGE 05 / 05 · THREATS &amp; STRATEGIC RESPONSE</span>
+      <h1 class="hero-title"><span class="gradient-t">T 危機：風險實證與破局建議</span></h1>
+      <p class="hero-lead">
+        外部環境同時面對學齡人口收縮、政府財政緊縮預期、第三方資訊系統網絡攻擊及基層支援需求上升。本頁以具體數據剖析四大危機，並提出面向 2027–2030 的四大破局行動方案。
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card" style="--card-accent: #F59E0B;">
+          <div class="kpi-label">26/27 全方位預算增幅</div>
+          <div class="kpi-value" style="color:#FCD34D;">+26.3%</div>
+          <div class="kpi-note">由 25/26 實際 $126.2 萬升至 $159.3 萬</div>
+        </div>
+        <div class="kpi-card" style="--card-accent: #F59E0B;">
+          <div class="kpi-label">課後支援實際超原預算</div>
+          <div class="kpi-value" style="color:#FCD34D;">+70.5%</div>
+          <div class="kpi-note">25/26 實際 $14.09 萬 vs 原計劃 $8.26 萬</div>
+        </div>
+        <div class="kpi-card" style="--card-accent: #F59E0B;">
+          <div class="kpi-label">26/27 公開獎項體育佔比</div>
+          <div class="kpi-value" style="color:#FCD34D;">91.7%</div>
+          <div class="kpi-note">11/12 項屬體育 · 須防「重體藝輕學術」觀感</div>
+        </div>
+        <div class="kpi-card" style="--card-accent: #F59E0B;">
+          <div class="kpi-label">第三方系統網安事故</div>
+          <div class="kpi-value" style="color:#FCD34D;">2026.12</div>
+          <div class="kpi-note">eClass 供應商遇襲致校內系統全日停擺</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHART -->
+    <section class="section-block" data-reveal="zoom-in">
+      <h2 class="section-title">數據視覺化：開支擴張與財政可持續性張力</h2>
+      <p class="section-desc">對比專項活動與支援開支的上升幅度，疊加 2024/25 的 132.5 萬元赤字，一旦政府未來收緊教育津貼，高開支模式將首當其衝。</p>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="panel-header">
+            <span class="panel-title">全方位學習及姊妹學校開支對比（港元）</span>
+            <span class="panel-tag">25/26 實際 vs 26/27 預算</span>
+          </div>
+          <div class="chart-wrap"><canvas id="chartTLwl"></canvas></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="panel-header">
+            <span class="panel-title">校本課後學習支援計劃開支對比（港元）</span>
+            <span class="panel-tag">基層支援需求急升 +70.5%</span>
+          </div>
+          <div class="chart-wrap"><canvas id="chartTSbasgp"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THREATS EVIDENCE CARDS -->
+    <section class="section-block" data-reveal="fade-up">
+      <h2 class="section-title">四大外部危機與結構性挑戰</h2>
+      <div class="evidence-grid">
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-t-soft); color:#FCD34D;">T-01</span>
+            <span class="panel-tag">收生競爭 · 口碑風險</span>
+          </div>
+          <h3 class="ev-title">學齡人口下跌 × 332A 跌穿三成的收生雙重壓力</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>人口結構收縮</strong>：全校約 789–797 人（24 班、每級約 130–140 人）。在西貢／將軍澳區適齡學童下跌的大環境下，中上游生源競爭加劇。</li>
+              <li><strong>形象失衡風險</strong>：2026 年 332A 跌至 29.6%，加上 26/27 首四個月官網公開的 12 項獎項中 11 項屬體育，若缺乏學術與創科喜訊平衡，容易令區內家長誤解學校「重體藝、輕學術」。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：25–26 DSE 統計、26–27 學校獎項及全方位計劃人數</div>
+        </article>
+
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-t-soft); color:#FCD34D;">T-02</span>
+            <span class="panel-tag">財政壓力 · 津貼收緊</span>
+          </div>
+          <h3 class="ev-title">政府財赤收緊資助與高投入活動模式的衝突</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>預算持續膨脹</strong>：全方位學習及姊妹學校預算由 25/26 實際開支 HK$126.2 萬大增 26.3% 至 26/27 的 HK$159.3 萬（本地增至 $109.0 萬、境外增至 $50.3 萬）。</li>
+              <li><strong>維護成本疊加</strong>：疊加 24/25 已錄得 HK$132.5 萬總赤字，以及綠化天地、水耕園地與 AI 設備的長遠折舊維護，若政府未來削減或整合津貼，財務壓力將顯著升溫。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：2024/25 財務報告、25–26 / 26–27 全方位學習報告與計劃</div>
+        </article>
+
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-t-soft); color:#FCD34D;">T-03</span>
+            <span class="panel-tag">資訊保安 · 營運中斷</span>
+          </div>
+          <h3 class="ev-title">第三方數碼平台網絡攻擊風險（2026 年 12 月實例）</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>真實停機事件</strong>：2026 年 12 月 14 日供應商 eClass 系統遭惡意攻擊，校方被迫於 12 月 15 日將內聯網全日下線作保安檢查。</li>
+              <li><strong>單點依賴弱點</strong>：停擺即時影響學生拍卡進出校園實時紀錄及網上請假檢視，須全校臨時改以電話人手通報，突顯高度依賴單一外部雲端平台所帶來的營運中斷與數據私隱風險。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：學校官網 2026 年 12 月 15 日校長特別消息通告</div>
+        </article>
+
+        <article class="evidence-card">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-t-soft); color:#FCD34D;">T-04</span>
+            <span class="panel-tag">社會需求 · 教師負荷</span>
+          </div>
+          <h3 class="ev-title">清貧家庭支援需求上升 × 多線改革引致教師過勞</h3>
+          <div class="ev-body">
+            <ul>
+              <li><strong>基層支援需求殷切</strong>：25/26 校本課後支援實際開支達 HK$140,919（較原計劃 $82,634 高出 70.5%），涵蓋補底、模擬試、成長營及服務學習，反映大量學生高度依賴學校填補家庭資源落差。</li>
+              <li><strong>改革疲勞隱憂</strong>：同時推進閱讀、家課筆記、跨科協作、AI 數字教育、成長思維、僕人領袖、ESG 工程及大批境外團，若未實質減省行政重疊，將持續削弱活動落實率與輔導深度。</li>
+            </ul>
+          </div>
+          <div class="source-chip">來源：25–26 校本課後支援報告與計劃書、26–27 學校周年計劃</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACTIONABLE ROADMAP 2027-2030 -->
+    <section class="section-block" data-reveal="zoom-in" style="border-top: 1px solid var(--border-subtle); padding-top: 3rem;">
+      <span class="eyebrow">STRATEGIC ROADMAP · 2027–2030 四大破局建議</span>
+      <h2 class="section-title">從 SWOT 到行動：給下一周期的四項優先策略</h2>
+      <p class="section-desc">針對上述實證落差，建議於 2027–2030 新發展周期集中資源落實以下四項高回報舉措：</p>
+
+      <div class="evidence-grid">
+        <article class="evidence-card" style="border-color: rgba(16,185,129,0.35);">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-s-soft); color:#6EE7B7;">ACTION 01</span>
+            <span class="panel-tag">SO / WO · 學術攻堅</span>
+          </div>
+          <h3 class="ev-title">設立「英文 2→3」與中游班精準拔升機制</h3>
+          <div class="ev-body">
+            針對 6P/6T/6K 邊緣生設立精準英文 3 級攻堅班，把高 2+ 基礎（93.9%）轉化為 332A 達標率；同時引入期中數據預警取代純主觀 70% 問卷指標，穩住理化生與主科 4+ 拔尖率。
+          </div>
+        </article>
+
+        <article class="evidence-card" style="border-color: rgba(56,189,248,0.35);">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-o-soft); color:#7DD3FC;">ACTION 02</span>
+            <span class="panel-tag">SO · 品牌升級</span>
+          </div>
+          <h3 class="ev-title">打造「ICT／STEAM × 水上體藝 × ESG」均衡品牌</h3>
+          <div class="ev-body">
+            將 ICT 4+ 61.5%、W 班 STEAM 及聯繫小學到校體驗包裝為核心收生賣點；官網同步平衡發佈創科、奧數、辯論與體藝獎項，並即時修正 Drupal Debug 標記及頁尾校名錯字。
+          </div>
+        </article>
+
+        <article class="evidence-card" style="border-color: rgba(245,158,11,0.35);">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-t-soft); color:#FCD34D;">ACTION 03</span>
+            <span class="panel-tag">WT · 財政與減負</span>
+          </div>
+          <h3 class="ev-title">推動財政紀律與活動「減量提質」，釋放教師空間</h3>
+          <div class="ev-body">
+            為赤字設收支平衡路線圖，整合跨組別重疊活動並淘汰取消率高的項目，提升推廣閱讀津貼運用率；將釋放的人手優先回補中五個別生涯規劃面談與學術跟進。
+          </div>
+        </article>
+
+        <article class="evidence-card" style="border-color: rgba(244,63,94,0.35);">
+          <div class="ev-header">
+            <span class="ev-num" style="background: var(--accent-w-soft); color:#FDA4AF;">ACTION 04</span>
+            <span class="panel-tag">WT · 數碼韌性</span>
+          </div>
+          <h3 class="ev-title">建立校務資訊保安備援預案，降低單點停擺風險</h3>
+          <div class="ev-body">
+            汲取 2026 年 12 月 eClass 受襲經驗，制定標準化的離線考勤與緊急家校通知備援流程（如備用短訊／網頁公告機制），並定期檢視校網與外部託管頁面的域名及保安設定。
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="page-nav-footer">
+      <a href="opportunities.html" class="page-nav-card">
+        <span class="page-nav-dir">← PREVIOUS PAGE</span>
+        <span class="page-nav-label" style="color:#7DD3FC;">04 O 機遇：具體數據與例子</span>
+      </a>
+      <a href="index.html" class="page-nav-card next">
+        <span class="page-nav-dir">BACK TO START ↺</span>
+        <span class="page-nav-label">01 返回 SWOT 總覽簡報</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      港澳信義會慕德中學（QMSS）SWOT 策略簡報 · Page 05 Threats &amp; Roadmap · 全站不含任何學生個人資料
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+    initChartDefaults();
+    new Chart(document.getElementById('chartTLwl'), {
+      type: 'bar',
+      data: {
+        labels: ['本地全方位活動', '境外交流及姊妹學校', '總開支'],
+        datasets: [
+          {
+            label: '2025–26 實際開支',
+            data: [856210, 405864, 1262074],
+            backgroundColor: 'rgba(148, 163, 184, 0.45)',
+            borderRadius: 6
+          },
+          {
+            label: '2026–27 預算開支',
+            data: [1089994, 503490, 1593484],
+            backgroundColor: 'rgba(245, 158, 11, 0.85)',
+            borderRadius: 6
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { y: { beginAtZero: true, ticks: { callback: v => '$' + (v / 10000).toFixed(0) + '萬' } } }
+      }
+    });
+
+    new Chart(document.getElementById('chartTSbasgp'), {
+      type: 'bar',
+      data: {
+        labels: ['2025–26 原計劃預算', '2025–26 實際開支'],
+        datasets: [{
+          label: '校本課後學習及支援計劃（港元）',
+          data: [82634, 140919],
+          backgroundColor: ['rgba(56, 189, 248, 0.65)', 'rgba(244, 63, 94, 0.85)'],
+          borderRadius: 8,
+          barThickness: 58
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { y: { beginAtZero: true, ticks: { callback: v => '$' + (v / 10000).toFixed(1) + '萬' } } },
+        plugins: { legend: { display: false } }
+      }
+    });
+  </script>
+</body>
+</html>
